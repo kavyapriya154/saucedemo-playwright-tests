@@ -1,0 +1,19 @@
+{
+  "name": "saucedemo-playwright-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright + TypeScript UI automation for the SauceDemo web shop",
+  "scripts": {
+    "test": "playwright test --project=chrome",
+    "test:headed": "playwright test --headed --project=chrome",
+    "test:ci": "playwright test --project=chromium --project=firefox",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.0",
+    "@types/node": "^20.14.0",
+    "dotenv": "^16.4.5",
+    "typescript": "^5.5.4"
+  }
+}
