@@ -4,7 +4,7 @@
 |---|---|
 | Application under test | SauceDemo (Swag Labs) – `https://www.saucedemo.com` |
 | Automation stack | Playwright Test + TypeScript, Page Object Model |
-| Author | _Your name_ |
+| Author | Kavya Priya |
 | Version | 1.0 |
 
 ---
